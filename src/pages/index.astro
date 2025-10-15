@@ -1,21 +1,154 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import ContextAlert from '../components/ContextAlert.astro';
-import Markdown from '../components/Markdown.astro';
-
-const explainer = `
-An Astro website can go way beyond static pages - on the right platform.
-
-Netlify supports not only [Streaming SSR](https://docs.astro.build/en/guides/server-side-rendering/#html-streaming) and fast [Edge Middleware](https://docs.astro.build/en/guides/middleware/), but also [on-demand revalidation](https://www.netlify.com/blog/cache-tags-and-purge-api-on-netlify/) and [stale-while-revalidate](https://www.netlify.com/blog/swr-and-fine-grained-cache-control/). 
-Any page or data can be rebuilt only when needed, without site visitors ever getting a performance hit.
-`;
 ---
 
-<Layout title="Welcome to Astro.">
-    <ContextAlert class="mb-8" />
-    <h1 class="mb-10">Netlify Platform Starter for Astro</h1>
-    <Markdown content={explainer} class="mb-10 text-lg" />
-    <p>
-        <a href="https://docs.netlify.com/frameworks/astro/" class="btn btn-lg sm:min-w-64">Read the Docs</a>
-    </p>
+<Layout title="Meet Naomh, The Breathing Queen">
+    <!-- Hero Section -->
+    <section class="text-center mb-16">
+        <div class="mb-8">
+            <div class="w-80 h-80 mx-auto rounded-full overflow-hidden border-6 border-primary mb-6">
+                <img src="/images/naomh-breathing-new.jpg" alt="Naomh - The Breathing Queen" class="w-full h-full object-cover">
+            </div>
+        </div>
+        <h1 class="text-5xl font-bold mb-6 text-white">Meet Naomh, The Breathing Queen</h1>
+        <p class="text-xl mb-8 text-gray-100">Helping you regulate your nervous system & restore balance through breath</p>
+        <p class="text-lg mb-8 text-gray-100">Transform your relationship with stress, anxiety, and overwhelm through the power of breathwork and nervous system regulation.</p>
+        <a href="#contact" class="btn btn-lg bg-primary text-white hover:bg-primary/85 inline-block mb-8">Book Now</a>
+        
+        <h2 class="text-3xl font-bold text-white mb-8">Are you struggling with...</h2>
+    </section>
+
+    <!-- Struggles Grid -->
+    <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
+        <!-- Anxiety & Overwhelm -->
+        <div class="bg-primary/10 border border-primary/20 rounded-lg p-6 hover:bg-primary/15 transition-colors text-center">
+            <div class="text-4xl mb-4">😰</div>
+            <h3 class="text-xl font-semibold text-white mb-3">Anxiety & Overwhelm</h3>
+            <p class="text-gray-100">Feeling constantly on edge, worried, or overwhelmed by daily stressors</p>
+        </div>
+
+        <!-- Poor Sleep Quality -->
+        <div class="bg-primary/10 border border-primary/20 rounded-lg p-6 hover:bg-primary/15 transition-colors text-center">
+            <div class="text-4xl mb-4">😴</div>
+            <h3 class="text-xl font-semibold text-white mb-3">Poor Sleep Quality</h3>
+            <p class="text-gray-100">Difficulty falling asleep, staying asleep, or waking up feeling rested</p>
+        </div>
+
+        <!-- Chronic Stress -->
+        <div class="bg-primary/10 border border-primary/20 rounded-lg p-6 hover:bg-primary/15 transition-colors text-center">
+            <div class="text-4xl mb-4">🔥</div>
+            <h3 class="text-xl font-semibold text-white mb-3">Chronic Stress</h3>
+            <p class="text-gray-100">Living in a constant state of fight-or-flight, unable to truly relax</p>
+        </div>
+
+        <!-- Racing Mind -->
+        <div class="bg-primary/10 border border-primary/20 rounded-lg p-6 hover:bg-primary/15 transition-colors text-center">
+            <div class="text-4xl mb-4">💭</div>
+            <h3 class="text-xl font-semibold text-white mb-3">Racing Mind</h3>
+            <p class="text-gray-100">Thoughts that won't slow down, making it hard to focus or be present</p>
+        </div>
+
+        <!-- Energy Crashes -->
+        <div class="bg-primary/10 border border-primary/20 rounded-lg p-6 hover:bg-primary/15 transition-colors text-center">
+            <div class="text-4xl mb-4">⚡</div>
+            <h3 class="text-xl font-semibold text-white mb-3">Energy Crashes</h3>
+            <p class="text-gray-100">Feeling drained, fatigued, or running on empty throughout the day</p>
+        </div>
+
+        <!-- Emotional Dysregulation -->
+        <div class="bg-primary/10 border border-primary/20 rounded-lg p-6 hover:bg-primary/15 transition-colors text-center">
+            <div class="text-4xl mb-4">🎭</div>
+            <h3 class="text-xl font-semibold text-white mb-3">Emotional Dysregulation</h3>
+            <p class="text-gray-100">Difficulty managing emotions, feeling reactive or disconnected</p>
+        </div>
+
+        <!-- Asthma/COPD -->
+        <div class="bg-primary/10 border border-primary/20 rounded-lg p-6 hover:bg-primary/15 transition-colors text-center">
+            <div class="text-4xl mb-4">💨</div>
+            <h3 class="text-xl font-semibold text-white mb-3">Asthma/COPD</h3>
+            <p class="text-gray-100">Respiratory conditions affecting your breathing and quality of life</p>
+        </div>
+
+        <!-- Long COVID -->
+        <div class="bg-primary/10 border border-primary/20 rounded-lg p-6 hover:bg-primary/15 transition-colors text-center">
+            <div class="text-4xl mb-4">🦠</div>
+            <h3 class="text-xl font-semibold text-white mb-3">Long COVID</h3>
+            <p class="text-gray-100">Persistent symptoms affecting your breathing and overall well-being</p>
+        </div>
+    </section>
+
+    <!-- About Naomh Section -->
+    <section class="bg-complementary/20 rounded-xl p-8 mb-16">
+        <h2 class="text-3xl font-bold text-white mb-6 text-center">Meet Naomh, The Breathing Queen</h2>
+        <div class="max-w-5xl mx-auto">
+            <!-- Side-by-side layout: Image and Text -->
+            <div class="flex flex-col md:flex-row items-center gap-8">
+                <!-- Larger Running Photo -->
+                <div class="flex-shrink-0">
+                    <div class="w-80 h-80 rounded-full border-4 border-primary overflow-hidden">
+                        <img src="/images/naomh-running-new.jpg" alt="Naomh - Athletic Performance" class="w-full h-full object-cover object-center">
+                    </div>
+                </div>
+                
+                <!-- Text Content -->
+                <div class="flex-1 text-center md:text-left">
+                    <p class="text-lg text-gray-100 mb-6">
+                        I'm also a physiotherapist, a <span class="font-bold text-primary text-xl">BradCliff Breathing Practitioner</span>, and a certified Pilates instructor specializing in nervous system regulation. I've personally experienced anxiety, panic attacks, and the challenges of being hypermobile — and I've used breathwork and Pilates to help stabilize and regulate my body and mind. This lived experience really informs how I work etc..
+                    </p>
+                    <p class="text-gray-100">
+                        With years of experience in movement and breath work, I help people transform their health by teaching them how to breathe properly. 
+                        Whether you're dealing with anxiety, chronic pain, or simply want to optimize your well-being, I'm here to guide you on your journey to better breathing and better living.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Five-Minute Nervous Reset Section -->
+    <section class="bg-primary/5 rounded-xl p-8 mb-16 text-center">
+        <h2 class="text-3xl font-bold text-white mb-6">Five-Minute Nervous System Reset</h2>
+        <div class="max-w-4xl mx-auto">
+            <p class="text-lg text-gray-100 mb-6">
+                Start your healing journey with this quick and effective breathing exercise designed to calm your nervous system and restore balance.
+            </p>
+            
+            <!-- Resource Download Link -->
+            <div class="bg-complementary/20 rounded-lg p-6 mb-8">
+                <h3 class="text-xl font-semibold text-white mb-4">Get Your Free 5-Minute Reset Guide</h3>
+                <p class="text-gray-100 mb-4">Download our comprehensive step-by-step guide with breathing techniques you can use anywhere, anytime.</p>
+                <a href="/resources/5-minute-nervous-system-reset-guide.pdf" 
+                   class="btn btn-lg bg-primary text-white hover:bg-primary/85 inline-block mb-4"
+                   download>Download Free Guide</a>
+            </div>
+            
+            <div class="bg-complementary/20 rounded-lg p-6">
+                <h3 class="text-xl font-semibold text-white mb-4">Try This Now:</h3>
+                <ol class="text-left text-gray-100 space-y-3 max-w-2xl mx-auto">
+                    <li>1. Sit comfortably with your feet on the ground</li>
+                    <li>2. Place one hand on your chest, one on your belly</li>
+                    <li>3. Breathe in slowly through your nose for 4 counts</li>
+                    <li>4. Hold your breath gently for 2 counts</li>
+                    <li>5. Exhale slowly through your mouth for 6 counts</li>
+                    <li>6. Repeat for 5 minutes</li>
+                </ol>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Substack Section -->
+    <section class="bg-gradient-to-r from-primary/20 to-complementary/20 rounded-xl p-8 text-center">
+        <h2 class="text-3xl font-bold text-white mb-6">Join My Breathing Community</h2>
+        <p class="text-lg text-gray-100 mb-8">
+            Get weekly breathing tips, guided exercises, and insights into nervous system health delivered straight to your inbox.
+        </p>
+        <div class="space-y-4">
+            <a href="https://substack.com/@breathingqueen" target="_blank" rel="noopener noreferrer" 
+               class="btn btn-lg bg-white text-complementary hover:bg-gray-100 inline-block">
+                Subscribe to My Substack
+            </a>
+            <p class="text-sm text-gray-200">
+                Join hundreds of people transforming their health through better breathing
+            </p>
+        </div>
+    </section>
 </Layout>
